@@ -9,7 +9,8 @@ brew install --include-test xd-deng/rediseen/rediseen
 
 rediseen version
 ```
-6. **Validate DockerHub Release**: Run commands below to ensure Docker images on Docker Hub are updated properly
+6. **Validate DockerHub Release**: Run commands below to ensure Docker images on Docker Hub are updated properly. Build status can be checked at https://hub.docker.com/repository/docker/xddeng/rediseen/builds
+
 ```
 docker pull xddeng/rediseen:latest
 docker run xddeng/rediseen:latest rediseen version
