@@ -6,6 +6,8 @@
 ```
 brew uninstall rediseen # if you have already installed older version using Brew
 brew install --include-test xd-deng/rediseen/rediseen
+
+rediseen version
 ```
 6. **Validate DockerHub Release**: Run commands below to ensure Docker images on Docker Hub are updated properly
 ```
