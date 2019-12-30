@@ -8,12 +8,18 @@ Redis CLI provides a nice [command "INFO"](https://redis.io/commands/info) to al
 Now with [`Rediseen`](https://github.com/XD-DENG/rediseen) (as from version 2.1.0), you can expose & read these information much more conveniently, simply via HTTP API.
 
 ### Install & Start the Service
+
 ```bash
 brew install XD-DENG/rediseen/rediseen
 
 export REDISEEN_REDIS_URI="redis://:@localhost:6379"
+export REDISEEN_DB_EXPOSED=0
+export REDISEEN_KEY_PATTERN_EXPOSED="key pattern you would like to expose"
+
 rediseen start
 ```
+
+(`REDISEEN_KEY_PATTERN_EXPOSED` is intended to help you specify the Redis keys you expose to clients (that's what Rediseen is mainly designed for). If you prefer to run Rediseen ONLY for exposing results of `INFO` command, simply put a value which doesn't match with any of your keys in Redis.)
 
 ### Get the Redis Server Information/Statistics
 
